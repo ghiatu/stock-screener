@@ -1,0 +1,13 @@
+{
+  "data": {
+    "ticker": "AGMB",
+    "fetch_date": "2026-12-23T06:10:57.564154",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.518543,
+      "2025-12-31 00:00:00": -0.466064
+    },
+    "eps_qoq_change": 10.120472169135443,
+    "inventory_breakdown_available": false
+  },
+  "fetched_at": "2026-12-23T06:10:57.564627"
+}
