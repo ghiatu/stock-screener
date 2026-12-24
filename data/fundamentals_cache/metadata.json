@@ -2060,8 +2060,8 @@
     "in_earnings_season": false
   },
   "PFBC": {
-    "last_updated": "2026-08-14T14:07:45.252526",
-    "in_earnings_season": true
+    "last_updated": "2026-12-24T19:05:45.859360",
+    "in_earnings_season": false
   },
   "PFE": {
     "last_updated": "2026-12-23T06:52:27.631154",
@@ -9497,6 +9497,10 @@
   },
   "ZDGE": {
     "last_updated": "2026-12-23T07:11:01.292778",
+    "in_earnings_season": false
+  },
+  "FRAF": {
+    "last_updated": "2026-12-24T18:44:50.809753",
     "in_earnings_season": false
   }
 }
